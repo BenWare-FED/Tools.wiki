@@ -6,3 +6,7 @@ aLEAPP
 
 iLEAPP
 
+WinPrefetchView
+
+FTK Imager
+
