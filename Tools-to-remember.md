@@ -8,5 +8,7 @@ iLEAPP
 
 WinPrefetchView
 
+JumplistView
+
 FTK Imager
 
