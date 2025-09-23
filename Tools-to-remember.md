@@ -12,3 +12,7 @@ JumplistView
 
 FTK Imager
 
+Shadow Explorer
+
+
+
